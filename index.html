@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Shaista! ❤️</title>
+  
+  <!-- Premium Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Outfit:wght@300;400;600;800&family=Playfair+Display:ital,wght@0,600;0,800;1,400&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Hearts Background -->
+  <div class="bg-hearts-container" id="bg-hearts"></div>
+
+  <!-- Background Music Audio Element -->
+  <audio id="bg-music" src="nastelbom-happy-birthday-471481.mp3" autoplay loop></audio>
+
+  <!-- Background Music Toggle -->
+  <button id="music-toggle" class="music-toggle-btn" aria-label="Toggle Music">
+    <span class="icon">🎵</span>
+    <span class="text">Play Music</span>
+  </button>
+
+  <!-- Main Container -->
+  <main class="card-container">
+    
+    <!-- STAGE 1: The Treasure Chest -->
+    <section id="stage-1" class="stage active">
+      <div class="stage-content">
+        <h1 class="romantic-title">Hello Shaista...</h1>
+        <p class="subtitle">There is a secret treasure waiting for you. Click the chest to unlock it!</p>
+        
+        <!-- Animated Treasure Chest -->
+        <div class="chest-wrapper" id="chest-click-zone">
+          <div class="glow-effect" id="chest-glow"></div>
+          <div class="treasure-chest" id="chest-element">
+            <div class="chest-lid">
+              <div class="chest-lid-accent"></div>
+            </div>
+            <div class="chest-body">
+              <div class="chest-lock"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Video Pop-out Container -->
+        <div class="video-popout-container" id="video-container">
+          <div class="video-header">
+            <h3>😂😂😂</h3>
+            <button class="close-video-btn" id="close-video">×</button>
+          </div>
+          <video id="meme-video" src="Gangaaayyyyyyyy guy singing gangayy song trending meme template_1.mp4" controls playsinline></video>
+        </div>
+
+        <button class="next-stage-btn hidden" id="to-stage-2">
+          Continue the Journey ✨
+        </button>
+      </div>
+    </section>
+
+    <!-- STAGE 2: Polaroid Memory Reveal -->
+    <section id="stage-2" class="stage">
+      <div class="stage-content">
+        <span class="stage-badge">A Sweet Memory</span>
+        <h2 class="stage-title">Tap to reveal... 📸</h2>
+        
+        <div class="polaroid-wrapper" id="polaroid-click-zone">
+          <div class="polaroid-card" id="polaroid-card">
+            <div class="polaroid-image-container">
+              <img id="wedding-photo" src="IMG_3189.jpg" alt="Shaista & Arshad Wedding">
+              <div class="polaroid-blur-overlay" id="blur-overlay">
+                <span class="tap-heart">❤️</span>
+              </div>
+            </div>
+            <div class="polaroid-caption" id="polaroid-caption">
+              💍
+            </div>
+            <div class="polaroid-sub-note" id="polaroid-sub-note">
+              I love you! ❤️
+            </div>
+          </div>
+        </div>
+
+        <button class="next-stage-btn hidden" id="to-stage-3">
+          Reveal Your Scratch Card 🎫
+        </button>
+      </div>
+    </section>
+
+    <!-- STAGE 3: Scratch-Card Coupon -->
+    <section id="stage-3" class="stage">
+      <div class="stage-content">
+        <span class="stage-badge">Birthday Scratch Card</span>
+        <h2 class="stage-title">Scratch the gold to reveal your coupons! 🎫</h2>
+        <p class="scratch-instruction">Use your finger or mouse to scratch away the gold foil.</p>
+        
+        <div class="scratch-card-wrapper">
+          <!-- Behind the scratch cover (the content to reveal) -->
+          <div class="scratch-content-bg">
+            <h3 class="coupon-header">🎁 VIP BIRTHDAY COUPONS 🎁</h3>
+            <div class="coupon-item">
+              <span class="coupon-icon">💬</span>
+              <div class="coupon-desc">
+                <strong>Argument Winner Card</strong>
+                <p>1x Free pass to win any debate with Arshad instantly.</p>
+              </div>
+            </div>
+            <div class="coupon-item">
+              <span class="coupon-icon">🍿</span>
+              <div class="coupon-desc">
+                <strong>Movie Night Remote</strong>
+                <p>Arshad watches whatever show you choose (no complaining!).</p>
+              </div>
+            </div>
+          </div>
+          <!-- Scratch Cover Canvas -->
+          <canvas id="scratch-canvas" width="340" height="220"></canvas>
+        </div>
+
+        <button class="next-stage-btn hidden" id="to-stage-4">
+          Continue...🎁
+        </button>
+      </div>
+    </section>
+
+    <!-- STAGE 4: The Sealed Envelope -->
+    <section id="stage-4" class="stage">
+      <div class="stage-content">
+        <span class="stage-badge">A Little Message</span>
+        <h2 class="stage-title romantic-font">For My Wife, My Best Friend</h2>
+        
+        <!-- Envelope Element -->
+        <div class="envelope-container" id="envelope-click-zone">
+          <div class="envelope">
+            <div class="envelope-back"></div>
+            <div class="letter-sheet" id="letter">
+              <div class="letter-inner">
+                <p class="letter-salutation">Dear Shaista,</p>
+                <div class="letter-body" id="typing-letter-text">
+                  <!-- Will be typed out dynamically for amazing effect -->
+                </div>
+                <div class="letter-signature">
+                  <p class="signature-name">— Arshad ❤️</p>
+                </div>
+              </div>
+            </div>
+            <div class="envelope-front"></div>
+            <div class="envelope-top-flap" id="envelope-flap"></div>
+            <div class="wax-seal" id="wax-seal">
+              <div class="wax-seal-heart">❤</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="tap-hint" id="seal-hint">Tap the wax seal to open the letter</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Confetti Canvas -->
+  <canvas id="confetti-canvas"></canvas>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
