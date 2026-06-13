@@ -579,6 +579,11 @@ function startTypingEffect() {
           triggerConfettiExplosion(8, true, null, null, 0.5);
         }
       }, 2000);
+      
+      // Reveal final surprise button after a short delay
+      setTimeout(() => {
+        document.getElementById('to-stage-5').classList.remove('hidden');
+      }, 1500);
     }
   }
   
@@ -622,3 +627,20 @@ envelopeZone.addEventListener('click', () => {
     });
   }
 })();
+
+// --- STAGE 5: LEGO Rose Reveal ---
+document.getElementById('to-stage-5').addEventListener('click', () => {
+  goToStage(5);
+  // Big confetti splash!
+  setTimeout(() => {
+    soundEffects.success();
+    triggerConfettiExplosion(120);
+    
+    // Heart fountain on the final stage
+    setInterval(() => {
+      if (currentStage === 5) {
+        triggerConfettiExplosion(8, true, null, null, 0.5);
+      }
+    }, 1500);
+  }, 500);
+});

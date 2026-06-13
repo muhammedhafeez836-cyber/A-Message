@@ -973,3 +973,35 @@ canvas#scratch-canvas {
     line-height: 1.5;
   }
 }
+
+/* STAGE 5: LEGO Rose Surprise CSS */
+.lego-rose-container {
+  perspective: 1000px;
+  margin: 20px 0;
+  cursor: default;
+}
+
+.lego-polaroid {
+  transform: rotate(2deg);
+  max-width: 300px;
+}
+
+.lego-polaroid:hover {
+  transform: rotate(-1deg) scale(1.04);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}
+
+.lego-img-container {
+  width: 268px;
+  height: 330px; /* portrait frame for flowers */
+}
+
+@media (max-width: 480px) {
+  .lego-polaroid {
+    max-width: 250px;
+  }
+  .lego-img-container {
+    width: 218px;
+    height: 270px;
+  }
+}
